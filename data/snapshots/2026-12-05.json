@@ -1,0 +1,210 @@
+{
+  "meetings": [
+    {
+      "meeting_date": "2026-12-09",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        96.59,
+        3.41,
+        0,
+        0
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-01-27",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        30,
+        70,
+        0,
+        0
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-03-17",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        0,
+        63.07,
+        36.93,
+        0
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-04-28",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        0,
+        17,
+        83,
+        0
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-06-09",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        0,
+        0,
+        94.14,
+        5.86
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-07-28",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        0,
+        0,
+        41,
+        59
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-09-15",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        0,
+        0,
+        76,
+        24
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    },
+    {
+      "meeting_date": "2027-11-17",
+      "n_cells": 4,
+      "n_cols": 4,
+      "probabilities": [
+        0,
+        0,
+        39.08,
+        60.92
+      ],
+      "ranges": [
+        "400-425",
+        "425-450",
+        "450-475",
+        "475-500"
+      ],
+      "sum": 100
+    }
+  ],
+  "snapshot_quikstrike": "",
+  "zq_prices": [
+    {
+      "contract": "ZQZ6",
+      "settle": 95.9313
+    },
+    {
+      "contract": "ZQF7",
+      "settle": 95.8375
+    },
+    {
+      "contract": "ZQG7",
+      "settle": 95.6925
+    },
+    {
+      "contract": "ZQH7",
+      "settle": 95.61
+    },
+    {
+      "contract": "ZQJ7",
+      "settle": 95.5175
+    },
+    {
+      "contract": "ZQK7",
+      "settle": 95.41
+    },
+    {
+      "contract": "ZQM7",
+      "settle": 95.55
+    },
+    {
+      "contract": "ZQN7",
+      "settle": 95.34
+    },
+    {
+      "contract": "ZQQ7",
+      "settle": 95.22
+    },
+    {
+      "contract": "ZQU7",
+      "settle": 95.305
+    },
+    {
+      "contract": "ZQV7",
+      "settle": 95.3075
+    },
+    {
+      "contract": "ZQX7",
+      "settle": 95.2675
+    },
+    {
+      "contract": "ZQZ7",
+      "settle": 95.345
+    }
+  ],
+  "snapshot_cn": "2026-12-05 06:30:00",
+  "captured_at_cn": "2026-12-05 06:30:00",
+  "collect_ct": "2026-12-04 16:30:05 CST",
+  "effective_snapshot_cn": "2026-12-05 06:30:00",
+  "us_trade_date": "2026-12-04",
+  "data_asof_ct": "2026-12-04 04:16:46 CT",
+  "data_asof_raw": "* Data as of 4 12月 2026 04:16:46 CT"
+}
